@@ -19,7 +19,7 @@ Official Android APK releases for **Kirana Hub** — a bilingual (**Hindi / Engl
 | --- | --- |
 | Package ID | `com.kiranahub.app` |
 | Latest Version | `v1.0.0` |
-| APK Size | `864 KB` |
+| APK Size | `881 KB` |
 | Minimum Android | Android 7.0+ (API 24) |
 | Web App | https://kirana-hub-one.vercel.app |
 
